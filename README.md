@@ -1,19 +1,21 @@
-<!-- Profile portfolio | @anku0669 -->
+<!-- LUMINAL / GitHub profile -->
 <div align="center">
-  <a href="https://github.com/anku0669"><img src="./assets/security-portfolio.svg" width="100%" alt="Ankush Bhadwar — AI Security and Penetration Testing"/></a>
+  <a href="https://anku0669.github.io/"><img width="100%" src="./assets/luminal-3d.svg" alt="Ankush Bhadwar — animated 3D security core; penetration testing and AI security engineering"/></a>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=2DD4BF&center=true&vCenter=true&width=620&lines=Offensive+Security+%7C+AI+Red+Teaming;Web+%26+API+Security+%7C+CTF+Player;Building+safer+intelligent+systems" alt="Research interests"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=C7F86D&center=true&vCenter=true&width=650&lines=Penetration+Testing+%2F+AI+Security;LLM+%26+Agent+Security+Research;Build+securely.+Think+adversarially." alt="Security research interests"/>
 
-  [![Portfolio](https://img.shields.io/badge/PORTFOLIO-0f172a?style=for-the-badge&logo=githubpages&logoColor=5eead4)](https://anku0669.github.io/)
-  [![Followers](https://img.shields.io/github/followers/anku0669?style=for-the-badge&logo=github&color=0f766e&label=FOLLOWERS)](https://github.com/anku0669?tab=followers)
-  [![Stars](https://img.shields.io/github/stars/anku0669?style=for-the-badge&logo=github&color=6d28d9&label=STARS)](https://github.com/anku0669?tab=repositories)
-  ![Profile views](https://komarev.com/ghpvc/?username=anku0669&label=PROFILE+VIEWS&color=0f766e&style=for-the-badge)
-</div>
+  [![Portfolio](https://img.shields.io/badge/Portfolio-18251A?style=for-the-badge&logo=githubpages&logoColor=C7F86D)](https://anku0669.github.io/)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankush-bhadwar/)
+  [![TryHackMe](https://img.shields.io/badge/TryHackMe-18251A?style=for-the-badge&logo=tryhackme&logoColor=C7F86D)](https://tryhackme.com/p/ANKUSH0669)
+  [![Notion](https://img.shields.io/badge/Notion-222222?style=for-the-badge&logo=notion&logoColor=white)](https://app.notion.com/p/3b97656f7ceb815c8f46dff60b92a1dd)
+  [![Medium](https://img.shields.io/badge/Medium-222222?style=for-the-badge&logo=medium&logoColor=white)](https://ankush0669.medium.com/)
+  [![Gumloop](https://img.shields.io/badge/Gumloop-18251A?style=for-the-badge&logoColor=C7F86D)](https://www.gumloop.com/templates/vulnscout?from=engineering)
 
-<div align="center">
+  [![Followers](https://img.shields.io/github/followers/anku0669?style=flat-square&logo=github&color=507b37)](https://github.com/anku0669?tab=followers)
+  [![Stars](https://img.shields.io/github/stars/anku0669?style=flat-square&logo=github&color=507b37)](https://github.com/anku0669?tab=repositories)
+  ![Profile views](https://komarev.com/ghpvc/?username=anku0669&label=Profile+views&color=507b37&style=flat-square)
 
-[Research](#01--research-profile) · [Projects](#02--featured-engineering-projects) · [Credentials](#03--credentials--continuous-learning) · [Toolkit](#04--technical-toolkit) · [Activity](#05--github-telemetry)
-
+  [About](#01--research-profile) · [Projects](#02--featured-engineering-projects) · [Credentials](#03--credentials--continuous-learning) · [Toolkit](#04--technical-toolkit) · [Activity](#05--github-telemetry) · [Knowledge base](#06--research--knowledge-base)
 </div>
 
 ## 01 / Research profile
@@ -28,6 +30,8 @@ I'm a CPENT-certified cybersecurity practitioner focused on penetration testing,
 | **Cloud & governance** | IAM, cloud security fundamentals, AI risk and ISO 27001 |
 
 > My approach: test within scope, document reproducible evidence, communicate risk and build effective mitigations.
+
+<img width="100%" src="./assets/luminal-research.svg" alt="Animated research domain map: AI security, offensive security, engineering and cloud governance"/>
 
 ## 02 / Featured engineering projects
 
@@ -60,6 +64,9 @@ I'm a CPENT-certified cybersecurity practitioner focused on penetration testing,
 - [Image Encryption](https://github.com/anku0669/image_encryption) — visual data encryption experiment.
 - [Card Encryption](https://github.com/anku0669/card_encryption) — payment-data protection experiment.
 - [User Auth](https://github.com/anku0669/user_auth) — authentication experiment.
+- [NadiShield Sentinel](https://anku0669.github.io/NadiShield/) — industrial change provenance research prototype; not a production OT appliance.
+- [VulnScout](https://www.gumloop.com/templates/vulnscout?from=engineering) — vulnerability intelligence agent.
+- [Climate Shock Lab](https://anku0669.github.io/climate-risk-observatory/) — interactive risk research observatory.
 - [All repositories](https://github.com/anku0669?tab=repositories)
 
 </details>
@@ -68,8 +75,12 @@ I'm a CPENT-certified cybersecurity practitioner focused on penetration testing,
 
 | Credential | Issuer |
 | :--- | :--- |
-| **Certified Penetration Testing Professional (CPENT)** | EC-Council |
-| **ISO/IEC 27001 Information Security Associate** | SkillFront |
+| **Certified Penetration Testing Professional (CPENT v2)** · July 2026 | EC-Council |
+| **ISO/IEC 27001 Information Security Associate** · August 2026 | SkillFront |
+
+**Education:** B.Tech, Computer Science & Engineering — Himachal Pradesh Technical University (as listed in my portfolio).
+
+**Completed training:** AI Security & Governance.
 
 **Current learning:** AI security and governance, cloud IAM, agent security, adversarial testing and CTF practice.
 
@@ -99,6 +110,14 @@ I'm a CPENT-certified cybersecurity practitioner focused on penetration testing,
 ## 05 / GitHub telemetry
 
 <div align="center">
+  <img width="100%" src="./assets/contributions-3d.svg" alt="Isometric GitHub contribution calendar"/>
+  <img width="100%" src="./assets/contributions-trace.svg" alt="Animated trace through contribution calendar"/>
+</div>
+
+<sub>Self-hosted graphics refresh via GitHub Actions. Initial placeholders remain until the first successful data refresh.</sub>
+
+
+<div align="center">
 <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anku0669&theme=github_dark" alt="Contribution overview"/>
 </div>
 
@@ -106,7 +125,7 @@ I'm a CPENT-certified cybersecurity practitioner focused on penetration testing,
 <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anku0669&theme=github_dark" alt="GitHub statistics"/>
 <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anku0669&theme=github_dark" alt="Repository languages"/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=anku0669&bg_color=0d1117&color=5eead4&line=2dd4bf&point=a78bfa&area=true&hide_border=true" alt="Recent activity graph"/>
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=anku0669&bg_color=0d1117&color=c7f86d&line=8eb94e&point=9bbcff&area=true&hide_border=true" alt="Recent activity graph"/>
 
 <img width="75%" src="https://streak-stats.demolab.com/?user=anku0669&theme=github-dark-blue&hide_border=true" alt="Contribution streak"/>
 
@@ -122,7 +141,20 @@ I'm a CPENT-certified cybersecurity practitioner focused on penetration testing,
 </div>
 </details>
 
-## 06 / Research direction
+## 06 / Research & knowledge base
+
+| Platform | Explore |
+| :--- | :--- |
+| [Notion cybersecurity learning hub](https://app.notion.com/p/3b97656f7ceb815c8f46dff60b92a1dd) | Eight indexed domains: TryHackMe, web security, Active Directory, bug bounty, CTFs, tools, HTB Academy and research |
+| [TryHackMe](https://tryhackme.com/p/ANKUSH0669) | Hands-on labs and challenge practice |
+| [Medium](https://ankush0669.medium.com/) | Public cybersecurity writing |
+| [Gumloop](https://www.gumloop.com/templates/vulnscout?from=engineering) | Vulnerability intelligence tooling |
+| [LinkedIn](https://www.linkedin.com/in/ankush-bhadwar/) | Professional profile and credentials |
+| [Portfolio](https://anku0669.github.io/) | Interactive 3D website and 12-project gallery |
+
+The Notion learning roadmap covers 565 rooms; this is a planned curriculum, not a completion count. Notion pages may require access. Live TryHackMe rank is not asserted.
+
+### Current research direction
 
 ```text
 CURRENT FOCUS
