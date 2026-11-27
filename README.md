@@ -10,7 +10,13 @@
   ![Profile views](https://komarev.com/ghpvc/?username=anku0669&label=PROFILE+VIEWS&color=0f766e&style=for-the-badge)
 </div>
 
-## 01 / About me
+<div align="center">
+
+[Research](#01--research-profile) · [Projects](#02--featured-engineering-projects) · [Credentials](#03--credentials--continuous-learning) · [Toolkit](#04--technical-toolkit) · [Activity](#05--github-telemetry)
+
+</div>
+
+## 01 / Research profile
 
 I'm a CPENT-certified cybersecurity practitioner focused on penetration testing, AI security and building practical security tools. I explore how applications, models and agentic systems fail — and how to make them more resilient.
 
@@ -25,65 +31,25 @@ I'm a CPENT-certified cybersecurity practitioner focused on penetration testing,
 
 ## 02 / Featured engineering projects
 
-<table>
-<tr><td width="50%" valign="top">
+<div align="center">
 
-### [SENTINEL-X](https://github.com/anku0669/sentinel-x)
-AI-powered cybersecurity dashboard combining security analysis, anomaly detection and research tooling.
+<a href="https://github.com/anku0669/sentinel-x"><img width="49%" src="./assets/project-sentinel-x.svg" alt="SENTINEL-X"/></a>
+<a href="https://github.com/anku0669/crypteon-oss"><img width="49%" src="./assets/project-crypteon-oss.svg" alt="Crypteon OSS"/></a>
+<a href="https://github.com/anku0669/orbita"><img width="49%" src="./assets/project-orbita.svg" alt="ORBITA"/></a>
+<a href="https://github.com/anku0669/qoralis-engine"><img width="49%" src="./assets/project-qoralis-engine.svg" alt="Qoralis Engine"/></a>
+<a href="https://github.com/anku0669/Ironynx"><img width="49%" src="./assets/project-ironynx.svg" alt="Ironyx Code"/></a>
+<a href="https://github.com/anku0669/india-ai-datacenter-tracker"><img width="49%" src="./assets/project-india-ai-datacenter-tracker.svg" alt="India AI Data Center Tracker"/></a>
 
-**FastAPI · React · ML · MCP**
+</div>
 
-[Explore repository](https://github.com/anku0669/sentinel-x) · [Web app](https://anku0669.github.io/sentinel-x)
-
-</td><td width="50%" valign="top">
-
-### [Crypteon OSS](https://github.com/anku0669/crypteon-oss)
-Open-source LLM red-team laboratory for controlled model evaluations and prompt-security research.
-
-**SvelteKit · TypeScript · Docker**
-
-[Explore repository](https://github.com/anku0669/crypteon-oss) · [Web app](https://anku0669.github.io/crypteon-oss/)
-
-</td></tr>
-<tr><td valign="top">
-
-### [ORBITA](https://github.com/anku0669/orbita)
-Research prototype for transparent, human-supervised agent workflows with policy gates and bounded workspace access.
-
-**Go · Agent safety · Auditing**
-
-[Explore repository](https://github.com/anku0669/orbita)
-
-</td><td valign="top">
-
-### [Qoralis Engine](https://github.com/anku0669/qoralis-engine)
-Hardware-aware local inference engine for large open models, including disk-streamed expert weights.
-
-**C · Local inference · Open models**
-
-[Explore repository](https://github.com/anku0669/qoralis-engine) · [Website](https://qoralis-engine.netlify.app/)
-
-</td></tr>
-<tr><td valign="top">
-
-### [Ironyx Code](https://github.com/anku0669/Ironynx)
-Gamified coding education platform with a browser IDE, programming challenges and learning tracks.
-
-**JavaScript · Monaco · Docker**
-
-[Explore repository](https://github.com/anku0669/Ironynx) · [Web app](https://anku0669.github.io/Ironynx/)
-
-</td><td valign="top">
-
-### [India AI Data Center Tracker](https://github.com/anku0669/india-ai-datacenter-tracker)
-Independent public-data project exploring AI infrastructure, resource consumption and environmental impact.
-
-**HTML · Leaflet · Open data**
-
-[Explore repository](https://github.com/anku0669/india-ai-datacenter-tracker) · [Live tracker](https://anku0669.github.io/india-ai-datacenter-tracker/)
-
-</td></tr>
-</table>
+| Project | Explore |
+| :--- | :--- |
+| SENTINEL-X | [Live application](https://anku0669.github.io/sentinel-x) |
+| Crypteon OSS | [Live lab](https://anku0669.github.io/crypteon-oss/) |
+| ORBITA | [Research prototype](https://github.com/anku0669/orbita) |
+| Qoralis Engine | [Website](https://qoralis-engine.netlify.app/) |
+| Ironyx Code | [Learning platform](https://anku0669.github.io/Ironynx/) |
+| India AI Tracker | [Interactive tracker](https://anku0669.github.io/india-ai-datacenter-tracker/) |
 
 <details>
 <summary><b>More repositories & experiments</b></summary>
@@ -133,15 +99,28 @@ Independent public-data project exploring AI infrastructure, resource consumptio
 ## 05 / GitHub telemetry
 
 <div align="center">
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anku0669&theme=github_dark" alt="Contribution overview"/>
+</div>
+
+<div align="center">
 <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anku0669&theme=github_dark" alt="GitHub statistics"/>
 <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anku0669&theme=github_dark" alt="Repository languages"/>
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anku0669&theme=github_dark" alt="Contribution history"/>
+
 <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=anku0669&bg_color=0d1117&color=5eead4&line=2dd4bf&point=a78bfa&area=true&hide_border=true" alt="Recent activity graph"/>
 
 <img width="75%" src="https://streak-stats.demolab.com/?user=anku0669&theme=github-dark-blue&hide_border=true" alt="Contribution streak"/>
 
 <sub>Live public GitHub activity · External cards may occasionally be unavailable.</sub>
 </div>
+
+<details>
+<summary><b>Additional activity analytics</b></summary>
+<div align="center">
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=anku0669&theme=github_dark" alt="Languages by commits"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anku0669&theme=github_dark&utcOffset=5.5" alt="Commit activity by hour"/>
+<img width="98%" src="https://github-trophies.vercel.app/?username=anku0669&theme=darkhub&no-frame=true&column=6" alt="GitHub trophies"/>
+</div>
+</details>
 
 ## 06 / Research direction
 
