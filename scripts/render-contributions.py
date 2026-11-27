@@ -55,3 +55,23 @@ if active:
     s+=f'<path d="{path}" fill="none" stroke="#e2ffc5" stroke-width="1" opacity=".16"/><circle r="3.2" fill="#f1ffd9"><animateMotion path="{path}" dur="18s" repeatCount="indefinite"/></circle>'
 s+='<text x="24" y="171" font-family="monospace" font-size="10" fill="#a4b4ab">ANIMATED TRACE THROUGH CONTRIBUTION DAYS / CALENDAR IS NOT SIMULATED</text>'
 write("contributions-trace.svg",s)
+
+# Recent 30-day activity graph, using the same real calendar data.
+recent=sorted(days,key=lambda day:day[3])[-30:]
+if recent:
+    limit=max(4, math.ceil(max(d[2] for d in recent)/4)*4)
+    def gx(i): return 58+i*866/max(1,len(recent)-1)
+    def gy(n): return 197-n*135/limit
+    pts=" ".join(f"{gx(i):.1f},{gy(d[2]):.1f}" for i,d in enumerate(recent))
+    s=header(960,248,"Recent GitHub activity: "+recent[0][3]+" to "+recent[-1][3])
+    s+='<defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c7f86d" stop-opacity=".3"/><stop offset="1" stop-color="#c7f86d" stop-opacity=".01"/></linearGradient></defs><g font-family="monospace"><text x="24" y="30" font-size="13" fill="#c7f86d" letter-spacing="1.5">RECENT ACTIVITY / LAST 30 DAYS</text>'
+    s+=f'<text x="936" y="30" text-anchor="end" fill="#a4b4ab" font-size="12">{sum(d[2] for d in recent)} contributions</text>'
+    for i in range(5):
+        n=i*limit//4
+        s+=f'<path d="M58 {gy(n)}H924" stroke="#26352e"/><text x="46" y="{gy(n)+4}" text-anchor="end" fill="#a4b4ab" font-size="11">{n}</text>'
+    s+=f'<polygon points="58,197 {pts} {gx(len(recent)-1):.1f},197" fill="url(#area)"/><polyline points="{pts}" fill="none" stroke="#c7f86d" stroke-width="2.4" stroke-linejoin="round"/>'
+    for i,d in enumerate(recent):
+        s+=f'<circle cx="{gx(i):.1f}" cy="{gy(d[2]):.1f}" r="2.6" fill="#c7f86d"><title>{escape(d[3])}: {d[2]}</title></circle>'
+        if i in (0,7,14,21,len(recent)-1):
+            s+=f'<text x="{gx(i):.1f}" y="222" fill="#a4b4ab" font-size="10" text-anchor="middle">{escape(d[3][5:])}</text>'
+    write("recent-activity.svg",s+"</g>")
