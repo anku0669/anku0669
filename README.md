@@ -114,7 +114,7 @@ I'm a CPENT-certified cybersecurity practitioner focused on penetration testing,
   <img width="100%" src="./assets/contributions-trace.svg" alt="Animated trace through contribution calendar"/>
 </div>
 
-<sub>Self-hosted graphics refresh via GitHub Actions. Initial placeholders remain until the first successful data refresh.</sub>
+<sub>Self-hosted graphics refresh via GitHub Actions. Contribution graphics are generated from GitHub calendar data.</sub>
 
 
 <div align="center">
@@ -125,7 +125,7 @@ I'm a CPENT-certified cybersecurity practitioner focused on penetration testing,
 <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anku0669&theme=github_dark" alt="GitHub statistics"/>
 <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anku0669&theme=github_dark" alt="Repository languages"/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=anku0669&bg_color=0d1117&color=c7f86d&line=8eb94e&point=9bbcff&area=true&hide_border=true" alt="Recent activity graph"/>
+<img width="98%" src="./assets/recent-activity.svg" alt="Recent activity graph"/>
 
 <img width="75%" src="https://streak-stats.demolab.com/?user=anku0669&theme=github-dark-blue&hide_border=true" alt="Contribution streak"/>
 
