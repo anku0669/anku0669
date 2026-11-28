@@ -33,6 +33,12 @@ I'm a CPENT-certified cybersecurity practitioner focused on penetration testing,
 
 <img width="100%" src="./assets/prism-research.svg" alt="Animated research domain map: AI security, offensive security, engineering and cloud governance"/>
 
+<div align="center">
+<a href="https://anku0669.github.io/#velocity"><img width="100%" src="./assets/prism-velocity.svg" alt="Animated concept car — explore the interactive WebGL automotive exhibit"/></a>
+</div>
+
+<sub>Creative technology exhibit: original procedural concept car and animated track. The interactive version runs on the portfolio website.</sub>
+
 ## 02 / Featured engineering projects
 
 <div align="center">
