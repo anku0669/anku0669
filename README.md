@@ -1,8 +1,8 @@
-<!-- LUMINAL / GitHub profile -->
+<!-- PRISM / GitHub profile -->
 <div align="center">
-  <a href="https://anku0669.github.io/"><img width="100%" src="./assets/infinity-knot.svg" alt="Ankush Bhadwar — animated projected 3D infinity knot; penetration testing and AI security engineering"/></a>
+  <a href="https://anku0669.github.io/"><img width="100%" src="./assets/prism-infinity.svg" alt="Ankush Bhadwar — animated projected 3D infinity knot; penetration testing and AI security engineering"/></a>
 
-  <a href="https://anku0669.github.io/"><img width="100%" src="./assets/infinity-portal.svg" alt="Explore the interactive WebGL portfolio"/></a>
+  <a href="https://anku0669.github.io/"><img width="100%" src="./assets/prism-portal.svg" alt="Explore the interactive WebGL portfolio"/></a>
 
   [![Portfolio](https://img.shields.io/badge/Portfolio-18251A?style=for-the-badge&logo=githubpages&logoColor=C7F86D)](https://anku0669.github.io/)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankush-bhadwar/)
@@ -31,7 +31,7 @@ I'm a CPENT-certified cybersecurity practitioner focused on penetration testing,
 
 > My approach: test within scope, document reproducible evidence, communicate risk and build effective mitigations.
 
-<img width="100%" src="./assets/luminal-research.svg" alt="Animated research domain map: AI security, offensive security, engineering and cloud governance"/>
+<img width="100%" src="./assets/prism-research.svg" alt="Animated research domain map: AI security, offensive security, engineering and cloud governance"/>
 
 ## 02 / Featured engineering projects
 
