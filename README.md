@@ -1,6 +1,6 @@
 <!-- LUMINAL / GitHub profile -->
 <div align="center">
-  <a href="https://anku0669.github.io/"><img width="100%" src="./assets/luminal-3d.svg" alt="Ankush Bhadwar — animated 3D security core; penetration testing and AI security engineering"/></a>
+  <a href="https://anku0669.github.io/"><img width="100%" src="./assets/nexus-network.svg" alt="Ankush Bhadwar — animated projected 3D research network; penetration testing and AI security engineering"/></a>
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=C7F86D&center=true&vCenter=true&width=650&lines=Penetration+Testing+%2F+AI+Security;LLM+%26+Agent+Security+Research;Build+securely.+Think+adversarially." alt="Security research interests"/>
 
@@ -52,7 +52,7 @@ I'm a CPENT-certified cybersecurity practitioner focused on penetration testing,
 | Crypteon OSS | [Live lab](https://anku0669.github.io/crypteon-oss/) |
 | ORBITA | [Research prototype](https://github.com/anku0669/orbita) |
 | Qoralis Engine | [Website](https://qoralis-engine.netlify.app/) |
-| Ironyx Code | [Learning platform](https://anku0669.github.io/Ironynx/) |
+| Ironyx Code | [Code Studio](https://anku0669.github.io/Ironynx/coding.html#home) · [ML Lab](https://anku0669.github.io/Ironynx/) · [Interview Arena](https://anku0669.github.io/Ironynx/arena.html) |
 | India AI Tracker | [Interactive tracker](https://anku0669.github.io/india-ai-datacenter-tracker/) |
 
 <details>
@@ -150,7 +150,7 @@ I'm a CPENT-certified cybersecurity practitioner focused on penetration testing,
 | [Medium](https://ankush0669.medium.com/) | Public cybersecurity writing |
 | [Gumloop](https://www.gumloop.com/templates/vulnscout?from=engineering) | Vulnerability intelligence tooling |
 | [LinkedIn](https://www.linkedin.com/in/ankush-bhadwar/) | Professional profile and credentials |
-| [Portfolio](https://anku0669.github.io/) | Interactive 3D website and 12-project gallery |
+| [Portfolio](https://anku0669.github.io/) | Interactive WebGL research atlas, 3D sculpture and project gallery |
 
 The Notion learning roadmap covers 565 rooms; this is a planned curriculum, not a completion count. Notion pages may require access. Live TryHackMe rank is not asserted.
 
